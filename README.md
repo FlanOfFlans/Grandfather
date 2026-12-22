@@ -3,6 +3,7 @@ Plays a chime for each hour
 
 # Dependencies
 [apscheduler](https://apscheduler.readthedocs.io/en/3.x/index.html)
+
 [playsound](https://github.com/TaylorSMarks/playsound) version 1.2.2
 
 
